@@ -46,6 +46,10 @@ features:
     details: 运行时仅依赖 agentproc SDK，纯 ESM，配置与密钥全部外置（${ENV} 运行时插值），明文永不入仓。
 ---
 
+::: warning 本项目已废弃（Deprecated）
+flowcast 已停止演进，编排能力已迁移到 [Plaita](https://github.com/jeffkit/plaita)。新项目请直接采用 Plaita；本站与 npm 包仅作**存量回退**参考，不再接受新功能。
+:::
+
 ## 三层架构
 
 flowcast 的核心心智模型是把"自我迭代"拆成三层，每层职责单一、可独立组合：
