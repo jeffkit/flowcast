@@ -1,5 +1,11 @@
 # AGENTS.md — flowcast
 
+> ## ⚠️ 本项目已废弃（Deprecated）——请改用 [Plaita](https://github.com/jeffkit/plaita)
+>
+> **flowcast 已停止演进**，编排能力已迁移到 **Plaita**。新项目请直接采用 Plaita；本仓与 npm 包**保留**仅供存量回退参考，不再接受新功能。
+> 迁移决议与背景：[ADR-2026-08-27 编排收敛到 plaita](https://github.com/jeffkit/infra4agent/blob/main/docs/ADR-2026-08-27-orchestration-converge-on-plaita.md)。
+> **下文描述的是历史架构**——用于读懂存量代码，不是推荐用法。AI 进仓后不要在本仓上投入新功能。
+
 > 轻量 workflow 编排：断点续跑 · HITL · 多 Agent 调度 · 自改沙箱 · 质量门 + L3 codegen。
 > 负责人：jeffkit | 创建：2026-06-11
 > 本文件是 AI / 开发者进入仓库的**唯一导航契约**。（`CLAUDE.md` 为本文件的软链，Claude Code 入口。）
@@ -128,7 +134,8 @@ provider / agent 配置**绝不硬编码在代码里**，按内容性质三分�
 
 ## 当前状态
 
-**当前里程碑：** {待人工填写}
+**当前状态：** 本项目已废弃（2026-08-27 起冻结，见顶部声明与 ADR）。本仓只做存量回退参考，不再接受新功能；缺陷修复仅在影响存量使用者时考虑。编排类需求请到 [Plaita](https://github.com/jeffkit/plaita)。
+本文件其余内容（模块地图、API、流程约定）描述的是**历史架构**，用于读懂存量代码。
 
 ## 深入阅读
 

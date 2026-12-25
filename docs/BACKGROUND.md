@@ -1,5 +1,7 @@
 # 项目背景与愿景（flowcast 为什么是现在这样）
 
+> ⚠️ **本文是历史愿景与路线图，含未完成项，不再代表未来方向。** flowcast 已废弃，编排能力已迁移到 [Plaita](https://github.com/jeffkit/plaita)；本仓与 npm 包仅作存量回退参考。
+
 > 本文是 flowcast 的「来龙去脉」叙事文档，回答 **为什么这么做、要去哪**。
 > 架构与 API 看 [CLAUDE.md](../CLAUDE.md)；步骤级执行记录看 [docs/exec-plans/](exec-plans/)。
 > 新 session 进入 flowcast 工作前，**先读本文**建立大局观。

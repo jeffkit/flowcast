@@ -1,5 +1,9 @@
 # 介绍
 
+::: warning 本项目已废弃（Deprecated）
+flowcast 已停止演进，编排能力已迁移到 [Plaita](https://github.com/jeffkit/plaita)。新项目请直接采用 Plaita；本页与 npm 包仅作**存量回退**参考，不再接受新功能。
+:::
+
 `flowcast` 是一个**轻量 workflow 编排框架**：断点续跑、HITL（人工介入）、多 CLI/agent 调度、自改安全沙箱、质量门，以及在其之上的 **L3 codegen 编排层**（动态生成并执行 flow）。
 
 它的设计约束很简单也很硬：**最小依赖（运行时仅依赖 agentproc SDK）、纯 ESM、Node ≥ 20**。
